@@ -1,0 +1,4 @@
+test_type,case_id,reset,enable,input_a,input_b,expected_output,observed_output,status,notes
+normal_case,T08,0,1,1,1,1,1,PASS,Matches AND logic when enabled and not in reset
+missing_input_case,T17,0,1,,1,ERROR_MISSING_INPUT,,PENDING,Empty input_a should be flagged as missing
+constraint_violation_case,T18,0,1,2,1,ERROR_INVALID_VALUE,,PENDING,input_a=2 violates single-bit binary (0 or 1) constraint
